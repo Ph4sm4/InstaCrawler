@@ -1,0 +1,5 @@
+.ig-session
+browser-profile/
+snapshots/
+followers_*.txt
+node_modules/
